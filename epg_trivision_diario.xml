@@ -3,51 +3,6 @@
   <channel id="trivision.cr">
     <display-name lang="es">Trivisión</display-name>
   </channel>
-  <programme start="20261224000000 -0600" stop="20261224003000 -0600" channel="trivision.cr">
-    <title lang="es">Repetición Tardeando</title>
-  </programme>
-  <programme start="20261224003000 -0600" stop="20261224013000 -0600" channel="trivision.cr">
-    <title lang="es">Perdidos En El Espacio</title>
-  </programme>
-  <programme start="20261224013000 -0600" stop="20261224020000 -0600" channel="trivision.cr">
-    <title lang="es">Batman</title>
-  </programme>
-  <programme start="20261224020000 -0600" stop="20261224040000 -0600" channel="trivision.cr">
-    <title lang="es">El Último Cazador De Estrellas</title>
-  </programme>
-  <programme start="20261224040000 -0600" stop="20261224050000 -0600" channel="trivision.cr">
-    <title lang="es">Música En Español</title>
-  </programme>
-  <programme start="20261224050000 -0600" stop="20261224070000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Noticiero</title>
-  </programme>
-  <programme start="20261224070000 -0600" stop="20261224090000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Nuestro Programa</title>
-  </programme>
-  <programme start="20261224090000 -0600" stop="20261224100000 -0600" channel="trivision.cr">
-    <title lang="es">Misión Imposible</title>
-  </programme>
-  <programme start="20261224100000 -0600" stop="20261224113000 -0600" channel="trivision.cr">
-    <title lang="es">Tardeando Por La Mañana</title>
-  </programme>
-  <programme start="20261224113000 -0600" stop="20261224150000 -0600" channel="trivision.cr">
-    <title lang="es">Noticias Trivisión</title>
-  </programme>
-  <programme start="20261224150000 -0600" stop="20261224170000 -0600" channel="trivision.cr">
-    <title lang="es">Nuestro Programa</title>
-  </programme>
-  <programme start="20261224170000 -0600" stop="20261224190000 -0600" channel="trivision.cr">
-    <title lang="es">Noticiero Estelar Trivisión</title>
-  </programme>
-  <programme start="20261224190000 -0600" stop="20261224210000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Nuestro Programa</title>
-  </programme>
-  <programme start="20261224210000 -0600" stop="20261224230000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Noticiero Estelar</title>
-  </programme>
-  <programme start="20261224230000 -0600" stop="20261225000000 -0600" channel="trivision.cr">
-    <title lang="es">Repetición Tardeando</title>
-  </programme>
   <programme start="20261225000000 -0600" stop="20261225003000 -0600" channel="trivision.cr">
     <title lang="es">Repetición Tardeando</title>
   </programme>
@@ -143,5 +98,68 @@
   </programme>
   <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="trivision.cr">
     <title lang="es">Música En Español/Película</title>
+  </programme>
+  <programme start="20261227000000 -0600" stop="20261227010000 -0600" channel="trivision.cr">
+    <title lang="es">Documental</title>
+  </programme>
+  <programme start="20261227010000 -0600" stop="20261227040000 -0600" channel="trivision.cr">
+    <title lang="es">Rep. Montaderas</title>
+  </programme>
+  <programme start="20261227040000 -0600" stop="20261227050000 -0600" channel="trivision.cr">
+    <title lang="es">Música En Español</title>
+  </programme>
+  <programme start="20261227050000 -0600" stop="20261227060000 -0600" channel="trivision.cr">
+    <title lang="es">Los 3 Chiflados</title>
+  </programme>
+  <programme start="20261227060000 -0600" stop="20261227070000 -0600" channel="trivision.cr">
+    <title lang="es">La Pantera Rosa</title>
+  </programme>
+  <programme start="20261227070000 -0600" stop="20261227073000 -0600" channel="trivision.cr">
+    <title lang="es">El Pato Lucas</title>
+  </programme>
+  <programme start="20261227073000 -0600" stop="20261227080000 -0600" channel="trivision.cr">
+    <title lang="es">Los Autos Locos</title>
+  </programme>
+  <programme start="20261227080000 -0600" stop="20261227090000 -0600" channel="trivision.cr">
+    <title lang="es">Heathcliff</title>
+  </programme>
+  <programme start="20261227090000 -0600" stop="20261227100000 -0600" channel="trivision.cr">
+    <title lang="es">Transformers G1</title>
+  </programme>
+  <programme start="20261227100000 -0600" stop="20261227110000 -0600" channel="trivision.cr">
+    <title lang="es">El Túnel Del Tiempo</title>
+  </programme>
+  <programme start="20261227110000 -0600" stop="20261227120000 -0600" channel="trivision.cr">
+    <title lang="es">Mi Bella Genio</title>
+  </programme>
+  <programme start="20261227120000 -0600" stop="20261227130000 -0600" channel="trivision.cr">
+    <title lang="es">Semanario Olímpico</title>
+  </programme>
+  <programme start="20261227130000 -0600" stop="20261227140000 -0600" channel="trivision.cr">
+    <title lang="es">Video Hits</title>
+  </programme>
+  <programme start="20261227140000 -0600" stop="20261227160000 -0600" channel="trivision.cr">
+    <title lang="es">Película: El Hombre De Las Pistolas De Oro</title>
+  </programme>
+  <programme start="20261227160000 -0600" stop="20261227170000 -0600" channel="trivision.cr">
+    <title lang="es">Magnum</title>
+  </programme>
+  <programme start="20261227170000 -0600" stop="20261227180000 -0600" channel="trivision.cr">
+    <title lang="es">Viaje Al Fondo Del Mar</title>
+  </programme>
+  <programme start="20261227180000 -0600" stop="20261227190000 -0600" channel="trivision.cr">
+    <title lang="es">Los Invasores</title>
+  </programme>
+  <programme start="20261227190000 -0600" stop="20261227200000 -0600" channel="trivision.cr">
+    <title lang="es">Música En Inglés</title>
+  </programme>
+  <programme start="20261227200000 -0600" stop="20261227220000 -0600" channel="trivision.cr">
+    <title lang="es">Montaderas</title>
+  </programme>
+  <programme start="20261227220000 -0600" stop="20261227230000 -0600" channel="trivision.cr">
+    <title lang="es">Música En Español</title>
+  </programme>
+  <programme start="20261227230000 -0600" stop="20261228000000 -0600" channel="trivision.cr">
+    <title lang="es">Rep. Video Hits</title>
   </programme>
 </tv>
