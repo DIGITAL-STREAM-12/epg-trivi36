@@ -3,51 +3,6 @@
   <channel id="trivision.cr">
     <display-name lang="es">Trivisión</display-name>
   </channel>
-  <programme start="20261225000000 -0600" stop="20261225003000 -0600" channel="trivision.cr">
-    <title lang="es">Repetición Tardeando</title>
-  </programme>
-  <programme start="20261225003000 -0600" stop="20261225013000 -0600" channel="trivision.cr">
-    <title lang="es">Perdidos En El Espacio</title>
-  </programme>
-  <programme start="20261225013000 -0600" stop="20261225020000 -0600" channel="trivision.cr">
-    <title lang="es">Batman</title>
-  </programme>
-  <programme start="20261225020000 -0600" stop="20261225040000 -0600" channel="trivision.cr">
-    <title lang="es">Tiempos Difíciles</title>
-  </programme>
-  <programme start="20261225040000 -0600" stop="20261225050000 -0600" channel="trivision.cr">
-    <title lang="es">Música En Inglés</title>
-  </programme>
-  <programme start="20261225050000 -0600" stop="20261225070000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Noticiero</title>
-  </programme>
-  <programme start="20261225070000 -0600" stop="20261225090000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Nuestro Programa</title>
-  </programme>
-  <programme start="20261225090000 -0600" stop="20261225100000 -0600" channel="trivision.cr">
-    <title lang="es">Tierra De Gigantes</title>
-  </programme>
-  <programme start="20261225100000 -0600" stop="20261225113000 -0600" channel="trivision.cr">
-    <title lang="es">Tardeando Por La Mañana</title>
-  </programme>
-  <programme start="20261225113000 -0600" stop="20261225150000 -0600" channel="trivision.cr">
-    <title lang="es">Noticias Trivisión</title>
-  </programme>
-  <programme start="20261225150000 -0600" stop="20261225170000 -0600" channel="trivision.cr">
-    <title lang="es">Nuestro Programa</title>
-  </programme>
-  <programme start="20261225170000 -0600" stop="20261225190000 -0600" channel="trivision.cr">
-    <title lang="es">Noticiero Estelar Trivisión</title>
-  </programme>
-  <programme start="20261225190000 -0600" stop="20261225210000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Nuestro Programa</title>
-  </programme>
-  <programme start="20261225210000 -0600" stop="20261225230000 -0600" channel="trivision.cr">
-    <title lang="es">Rep. Noticiero Estelar</title>
-  </programme>
-  <programme start="20261225230000 -0600" stop="20261226000000 -0600" channel="trivision.cr">
-    <title lang="es">Repetición Tardeando</title>
-  </programme>
   <programme start="20261226000000 -0600" stop="20261226003000 -0600" channel="trivision.cr">
     <title lang="es">Repetición Tardeando</title>
   </programme>
@@ -161,5 +116,50 @@
   </programme>
   <programme start="20261227230000 -0600" stop="20261228000000 -0600" channel="trivision.cr">
     <title lang="es">Rep. Video Hits</title>
+  </programme>
+  <programme start="20261228000000 -0600" stop="20261228013000 -0600" channel="trivision.cr">
+    <title lang="es">Concierto</title>
+  </programme>
+  <programme start="20261228013000 -0600" stop="20261228020000 -0600" channel="trivision.cr">
+    <title lang="es">Batman</title>
+  </programme>
+  <programme start="20261228020000 -0600" stop="20261228040000 -0600" channel="trivision.cr">
+    <title lang="es">El Extraño</title>
+  </programme>
+  <programme start="20261228040000 -0600" stop="20261228050000 -0600" channel="trivision.cr">
+    <title lang="es">Música 70s</title>
+  </programme>
+  <programme start="20261228050000 -0600" stop="20261228060000 -0600" channel="trivision.cr">
+    <title lang="es">Documental</title>
+  </programme>
+  <programme start="20261228060000 -0600" stop="20261228070000 -0600" channel="trivision.cr">
+    <title lang="es">El Gran Chaparral</title>
+  </programme>
+  <programme start="20261228070000 -0600" stop="20261228090000 -0600" channel="trivision.cr">
+    <title lang="es">Rep. Nuestro Programa</title>
+  </programme>
+  <programme start="20261228090000 -0600" stop="20261228100000 -0600" channel="trivision.cr">
+    <title lang="es">Los Beverly Ricos</title>
+  </programme>
+  <programme start="20261228100000 -0600" stop="20261228113000 -0600" channel="trivision.cr">
+    <title lang="es">Tardeando Por La Mañana</title>
+  </programme>
+  <programme start="20261228113000 -0600" stop="20261228150000 -0600" channel="trivision.cr">
+    <title lang="es">Noticias Trivisión</title>
+  </programme>
+  <programme start="20261228150000 -0600" stop="20261228170000 -0600" channel="trivision.cr">
+    <title lang="es">Nuestro Programa</title>
+  </programme>
+  <programme start="20261228170000 -0600" stop="20261228190000 -0600" channel="trivision.cr">
+    <title lang="es">Noticiero Estelar Trivisión</title>
+  </programme>
+  <programme start="20261228190000 -0600" stop="20261228210000 -0600" channel="trivision.cr">
+    <title lang="es">Rep. Nuestro Programa</title>
+  </programme>
+  <programme start="20261228210000 -0600" stop="20261228230000 -0600" channel="trivision.cr">
+    <title lang="es">Rep. Noticiero Estelar</title>
+  </programme>
+  <programme start="20261228230000 -0600" stop="20261229000000 -0600" channel="trivision.cr">
+    <title lang="es">Repetición Tardeando</title>
   </programme>
 </tv>
